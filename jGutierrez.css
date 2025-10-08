@@ -1,0 +1,90 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+header{
+    background-color: lightgoldenrodyellow;
+    padding: 10px 0;
+}
+
+header ul{
+    list-style: none;
+    margin: 0;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+header li{
+    display: inline-block;
+}
+header a{
+    text-decoration: none;
+    color: inherit;
+    padding: 6px 10px;
+    display: block;
+}
+header a:hover{
+    background-color: lightgray;
+    border-radius: 15px;
+    box-shadow: 3px 3px px grey;
+    cursor: pointer;
+}
+
+#sobreMi, #estaAsignatura{
+    color: black;
+    display: inline-block;
+    width: 45%;
+    margin: 10px;
+}
+h1{
+    text-align: center;
+}
+img{
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+section.descripcion{
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+}
+section{
+    margin: 20px;
+    padding: 10px;
+    border: black 2px solid;
+    border-radius: 5px;
+    background-color: lightyellow;
+    box-shadow: 5px 5px 5px grey;
+}
+
+.descripcion{
+    text-align: center;
+}
+footer{
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+button{
+    background-color: darkblue;
+    border-radius: 15px;
+    box-shadow: 15px 15px 5px grey;
+    padding: 10px;
+    margin: 10px;
+
+}
+button:hover{
+    background-color: blue;
+    cursor: pointer;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+a.linkFoto{
+    color: white;
+}
